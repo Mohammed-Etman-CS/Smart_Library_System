@@ -1,0 +1,9 @@
+
+#! Compiled executables and object files
+*.exe
+*.o
+*.obj
+*.out
+
+#! VS Code folder
+.vscode/
